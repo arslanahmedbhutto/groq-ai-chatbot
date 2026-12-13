@@ -2,8 +2,6 @@ import streamlit as st
 import os
 from openai import OpenAI
 
-import utils.transport
-import utils.session
 # -----------------------
 # Page Configuration
 # -----------------------
